@@ -3,7 +3,7 @@
 //
 // The chain is not safe for concurrent access across goroutines, the caller is responsible for
 // synchronising concurrent access.
-package chain // import "go.followtheprocess.codes/chain"
+package chain
 
 import (
 	"iter"

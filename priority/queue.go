@@ -3,7 +3,7 @@
 //
 // The queue is not safe for concurrent access across goroutines, the caller is responsible for
 // synchronising concurrent access.
-package priority // import "go.followtheprocess.codes/collections/priority"
+package priority
 
 import (
 	"iter"
@@ -103,7 +103,7 @@ func (q *Queue[T]) Pop() (item T, ok bool) {
 
 	// Return the last element (now the highest priority) and trim the queue
 	elem := q.container[n]
-	q.container = (q.container)[:n]
+	q.container = q.container[:n]
 
 	// Update heap order
 	q.siftDown(0, n)

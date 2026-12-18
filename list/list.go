@@ -8,7 +8,7 @@
 //
 // The list is not safe for concurrent access across goroutines, the caller is responsible for
 // synchronising concurrent access.
-package list // import "go.followtheprocess.codes/collections/list"
+package list
 
 import "iter"
 

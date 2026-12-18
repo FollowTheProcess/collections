@@ -3,7 +3,7 @@
 //
 // The map is not safe for concurrent access across goroutines, the caller is responsible for
 // synchronising concurrent access.
-package orderedmap // import "go.followtheprocess.codes/collections/orderedmap"
+package orderedmap
 
 import "iter"
 

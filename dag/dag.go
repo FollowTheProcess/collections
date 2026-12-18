@@ -4,7 +4,7 @@
 // synchronising concurrent access.
 //
 // [Directed Acyclic Graph]: https://en.wikipedia.org/wiki/Directed_acyclic_graph
-package dag // import "go.followtheprocess.codes/collections/dag"
+package dag
 
 import (
 	"fmt"
